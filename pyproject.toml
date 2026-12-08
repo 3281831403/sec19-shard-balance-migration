@@ -1,0 +1,8 @@
+[project]
+name = "sec19-shard-balance-migration"
+version = "0.1.0"
+description = "Multi-objective task: shard balance and moves against routing table size"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
